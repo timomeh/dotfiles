@@ -4,6 +4,9 @@ experimental = true
 dotfiles.root = "~/.dotfiles"
 dotfiles.default_mode = "symlink-each"
 
+[settings.self_update]
+auto = true
+
 [tools]
 age = "latest"
 bun = "latest"
@@ -54,6 +57,7 @@ _.path = ['./node_modules/.bin']
 "brew:thefuck" = "latest"
 "brew:watchman" = "latest"
 "brew:zellij" = "latest"
+"brew:yt-dlp" = "latest"
 "brew:zoxide" = "latest"
 "brew-cask:font-fira-code" = "latest"
 "brew-cask:font-fira-code-nerd-font" = "latest"
