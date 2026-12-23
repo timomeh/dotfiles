@@ -11,8 +11,10 @@ zellij = "latest"
 ripgrep = "latest"
 zoxide = "latest"
 "github:bnprks/mcfly-fzf" = { version = "1.0.4", filter_bins = "mcfly-fzf" }
+btop = { version = "latest", os = "linux" } # mise registry only provides linux right now
 
 [bootstrap.packages]
 "brew:fish" = { version = "latest", os = ["macos", "linux"] }
 "brew:mcfly" = { version = "latest", os = ["macos", "linux"] }
 "brew:thefuck" = { version = "latest", os = ["macos", "linux"] }
+"brew:btop" = { version = "latest", os = "macos" }
