@@ -29,9 +29,6 @@ end
 if type -q starship
   starship init fish | source
 end
-if type -q fnox
-  fnox activate fish | source
-end
 
 # init mcfly
 set -x MCFLY_FUZZY 2
