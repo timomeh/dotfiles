@@ -1,0 +1,14 @@
+# turbo-machine specific configuration
+
+[tools]
+age = "latest"
+bun = "latest"
+deno = "latest"
+elixir = "1.19.5"
+erlang = "latest"
+fnox = "latest"
+node = "26.4.0"
+"npm:eas-cli" = "latest"
+"npm:firebase-tools" = "latest"
+"npm:np" = "latest"
+usage = "latest"

@@ -1,0 +1,2 @@
+# Keep host-specific settings outside the dotfiles repository.
+Include ~/.ssh/config_local

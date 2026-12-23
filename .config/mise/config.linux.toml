@@ -1,0 +1,5 @@
+[dotfiles]
+"~/.ssh/config" = { source = "~/.dotfiles/ssh/linux/config", mode = "symlink" }
+
+[bootstrap.packages]
+"apt:git" = "latest"

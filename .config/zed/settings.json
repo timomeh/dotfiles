@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_ui_font_size": 16.0,
   "tab_size": 2,
   "inline_code_actions": true,
   "agent_servers": {
@@ -94,6 +95,9 @@
     "mode": "eager"
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
     "inline_assistant_model": {
       "provider": "openai-subscribed",
       "model": "gpt-5.5",
@@ -105,7 +109,6 @@
       "enable_thinking": true,
       "effort": "medium"
     },
-    "sidebar_side": "right",
     "dock": "right",
     "model_parameters": [],
     "enable_feedback": true
@@ -187,7 +190,7 @@
   "buffer_font_family": "Dank Mono",
   "buffer_font_weight": 400.0,
   "icon_theme": "Colored Zed Icons Theme Dark",
-  "ui_font_size": 16.0,
+  "ui_font_size": 17.0,
   "buffer_font_size": 16.0,
   "buffer_font_features": {
     "calt": false // Disable ligatures

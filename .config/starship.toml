@@ -1,6 +1,13 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-format = "$all $time$line_break$character"
+format = "${env_var.STARSHIP_BROCCOLI_LABEL}$all $time$line_break$character"
+
+[hostname]
+detect_env_vars = ['!STARSHIP_BROCCOLI_LABEL']
+
+[env_var.STARSHIP_BROCCOLI_LABEL]
+format = '[$env_value]($style) '
+style = 'green'
 
 [directory]
 truncation_length = 4

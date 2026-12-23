@@ -1,0 +1,46 @@
+[dotfiles]
+"~/.ssh/config" = { source = "~/.dotfiles/ssh/macos/config", mode = "symlink" }
+
+[bootstrap.brew.taps]
+"clintmod/formulas" = "https://github.com/clintmod/homebrew-formulas.git"
+"anomalyco/tap" = "https://github.com/anomalyco/homebrew-tap.git"
+
+[bootstrap.packages]
+"brew:cocoapods" = "latest"
+"brew:ffmpeg" = "latest"
+"brew:gh" = "latest"
+"brew:git" = "latest"
+"brew:gnupg" = "latest"
+"brew:gradle" = "latest"
+"brew:less" = "latest"
+"brew:mas" = "latest"
+"brew:opencode" = "latest"
+"brew:pinentry-mac" = "latest"
+"brew:stow" = "latest"
+"brew:watchman" = "latest"
+"brew:yt-dlp" = "latest"
+"brew-cask:font-fira-code" = "latest"
+"brew-cask:font-fira-code-nerd-font" = "latest"
+"brew-cask:font-hack-nerd-font" = "latest"
+"brew-cask:ghostty" = "latest"
+"brew-cask:sublime-text" = "latest"
+"brew-cask:orbstack" = "latest"
+"brew-cask:vorssaint" = "latest"
+
+[bootstrap.macos.dock]
+autohide = true
+orientation = "left"
+tilesize = 32
+magnification = false
+show_recents = false
+mru_spaces = false
+
+[bootstrap.macos.finder]
+show_all_files = true
+show_pathbar = true
+show_extensions_warning = false
+preferred_view_style = "column"
+
+[bootstrap.macos.defaults]
+"com.apple.dock" = { autohide-delay = 0.0 }
+"com.apple.finder" = { ShowExternalHardDrivesOnDesktop = false, ShowHardDrivesOnDesktop = false, ShowMountedServersOnDesktop = false, ShowRecentTags = false, ShowRemovableMediaOnDesktop = false, ShowSidebar = true }

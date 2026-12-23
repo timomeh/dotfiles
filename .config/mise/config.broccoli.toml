@@ -1,0 +1,4 @@
+# broccoli-machine specific configuration
+
+[env]
+STARSHIP_BROCCOLI_LABEL = '🥦 broccoli'
